@@ -4,7 +4,7 @@ Synaptic is an AI-assisted study workspace designed to transform text-based PDFs
 
 # Core Capabilities
 
-1. Automated PDF Parsing & Deck Generation: Upload text-based PDFs (up to 10 MB, processed entirely in memory without server storage) to generate flashcard decks of up to 20 cards.
+1. Automated PDF Parsing & Deck Generation: Upload text-based PDFs (up to 4 MB, processed entirely in memory without server storage) to generate flashcard decks of up to 20 cards.
 
 2. Resilient Card Generation: Deck generation uses time-limited AI requests with a bounded source-text prompt. Limited follow-up requests fill missing cards; if AI is unavailable or still returns too few, remaining cards are created from the study material.
 

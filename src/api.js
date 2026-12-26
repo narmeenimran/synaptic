@@ -10,9 +10,10 @@ import { STARTER_DECKS } from './starter-decks.js';
 import { extractTextFromPDF } from './pdf.js';
 
 const router = express.Router();
+const maxPdfFileSize = 4 * 1024 * 1024;
 const upload = multer({
   storage: multer.memoryStorage(),
-  limits: { fileSize: 10 * 1024 * 1024, files: 1 },
+  limits: { fileSize: maxPdfFileSize, files: 1 },
   fileFilter: (_req, file, callback) => {
     if (file.mimetype !== 'application/pdf' || !file.originalname.toLowerCase().endsWith('.pdf')) {
       callback(null, false);

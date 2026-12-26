@@ -34,7 +34,7 @@ app.use('/api', (_req, res) => {
 
 app.use((err, _req, res, _next) => {
   if (err?.code === 'LIMIT_FILE_SIZE') {
-    return res.status(413).json({ error: 'PDF files must be 10 MB or smaller.' });
+    return res.status(413).json({ error: 'PDF files must be 4 MB or smaller.' });
   }
 
   if (err?.name === 'MulterError') {
